@@ -7,7 +7,7 @@ def validate_name(name):
     # A name cannot be empty or contain only spaces.
     return len(name.strip()) > 0
 
-def validate_cody(name):
+def validate_cody(cody):
     # A name cannot be empty or contain only spaces.
     return name.equals("cody")
 
