@@ -29,3 +29,9 @@ jobs:
  
       - name: Verify installed dependencies 
         run: pip show flask pytest
+      
+      
+      - name: Verify installed dependencies 
+        run: pip show flask pytest 
+      - name: Run unit tests 
+        run: python -m pytest test_validation.py -v
