@@ -12,14 +12,16 @@ def test_registration_page():
     assert b'name="name"' in response.data
     assert b'name="password"' in response.data
     assert b'name="birthdate"' in response.data
+    assert b'name="cody"' in response.data
 
 
 def test_successful_registration():
     client = app.test_client()
     response = client.post('/', data={
-        'name': 'Alex Smith',
+        'name': 'Cody Smith',
         'password': 'Hello123',
         'birthdate': '2000-01-15'
+        'cody' : 'cody'
     })
 
     assert response.status_code == 200
@@ -33,6 +35,7 @@ def test_invalid_registration():
         'name': '',
         'password': 'Abc12',
         'birthdate': '2000-02-30'
+        'cody' : 'Alex'
     })
 
     assert response.status_code == 200
