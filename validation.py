@@ -7,6 +7,9 @@ def validate_name(name):
     # A name cannot be empty or contain only spaces.
     return len(name.strip()) > 0
 
+def validate_cody(name):
+    # A name cannot be empty or contain only spaces.
+    return name.equals("cody")
 
 def validate_password(password):
     # A password must have at least eight characters.
