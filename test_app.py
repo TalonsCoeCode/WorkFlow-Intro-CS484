@@ -13,7 +13,7 @@ def test_registration_page():
     assert b'name="password"' in response.data
     assert b'name="birthdate"' in response.data
     assert b'name="cody"' in response.data
-
+     
 
 def test_successful_registration():
     client = app.test_client()
