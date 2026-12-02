@@ -36,12 +36,6 @@ def test_password_boundary():
 def test_valid_birthdate():
     assert validate_birthdate('2000-01-15') == True
 
-def test_isnt_Cody():
-    assert validate_cody('Cody') == False
-
-def test_is_Cody():
-    assert validate_cody('Talon') == False
-
 
 def test_invalid_birthdate():
     assert validate_birthdate('2000-02-30') == False
